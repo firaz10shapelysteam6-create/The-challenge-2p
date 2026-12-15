@@ -1,0 +1,1 @@
+give @a gold_block
